@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free motion graphics skill for Claude Code · Derek Halvern</title>
+<meta name="description" content="A free skill that teaches Claude Code to make animated charts, ads and explainers with Remotion. Download it, drop it into your project, and ask for a video in one sentence.">
+<style>
+  body { margin: 0; background: #F5F2EA; color: #1F1E1C; font-family: Inter, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+  main { max-width: 920px; margin: 0 auto; padding: 56px 24px 72px; }
+  .home { color: #6B6862; text-decoration: none; font-size: 15px; }
+  h1 { font-size: 44px; line-height: 1.12; letter-spacing: -0.02em; margin: 20px 0 12px; max-width: 16em; }
+  h2 { font-size: 24px; margin: 48px 0 12px; }
+  .tag { font-size: 19px; color: #4A4843; margin: 0 0 24px; max-width: 36em; }
+  a { color: #A84E30; }
+  .btn { display: inline-block; background: #B5532F; color: #fff; text-decoration: none; font-weight: 600; font-size: 18px; padding: 13px 24px; border-radius: 10px; }
+  .btn:hover, .btn:focus-visible { background: #97421F; }
+  .free { color: #6B6862; margin-left: 14px; font-size: 15px; }
+  .clips { display: flex; gap: 16px; margin-top: 36px; align-items: flex-start; }
+  .clips figure { margin: 0; min-width: 0; }
+  .clips video { width: 100%; display: block; border-radius: 10px; background: #E8E2D5; }
+  .clips figcaption { font-size: 14px; color: #6B6862; margin-top: 6px; }
+  .wide { flex: 16; } .tall { flex: 5.0625; }
+  pre { background: #ECE7DB; border-radius: 10px; padding: 14px 18px; overflow-x: auto; font-size: 15px; line-height: 1.5; white-space: pre-wrap; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  li { margin-bottom: 8px; }
+  footer { margin-top: 56px; color: #6B6862; font-size: 14px; }
+  @media (max-width: 640px) { h1 { font-size: 34px; } .clips { flex-wrap: wrap; } .wide { flex: 1 1 100%; } .tall { flex: 0 1 60%; } .free { display: block; margin: 10px 0 0; } }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="/">Derek Halvern</a>
+  <h1>Free motion graphics skill for Claude Code</h1>
+  <p class="tag">It teaches Claude to make animated charts, ads and explainers from one sentence. Claude Code made the videos on this page.</p>
+  <a class="btn" href="motion-graphics.zip" download>Download the skill</a><span class="free">Free. No sign up, no email.</span>
+
+  <div class="clips">
+    <figure class="wide"><video src="chart.mp4" poster="chart.jpg" autoplay muted loop playsinline aria-label="Animated bar chart of a bakery's growth"></video><figcaption>Animated chart</figcaption></figure>
+    <figure class="tall"><video src="ad.mp4" poster="ad.jpg" autoplay muted loop playsinline aria-label="Vertical coffee ad"></video><figcaption>Phone ad</figcaption></figure>
+    <figure class="wide"><video src="email.mp4" poster="email.jpg" autoplay muted loop playsinline aria-label="Animated email explainer"></video><figcaption>Explainer</figcaption></figure>
+  </div>
+
+  <h2>Install it</h2>
+  <ol>
+    <li>Download the zip and unzip it. You get a folder called <code>motion-graphics</code>.</li>
+    <li>Put that folder inside your project, in <code>.claude/skills</code>. Make the folders if they aren't there.</li>
+    <li>Start a new session in that project and ask for a video, for example:</li>
+  </ol>
+  <pre><code>Make an 8 second animated bar chart for YouTube. My shop sold 120, 180, 260 and 410 orders in the last four months.</code></pre>
+  <p>Or let Claude install it. Put the zip in your project and say:</p>
+  <pre><code>Unzip motion-graphics.zip into .claude/skills, then delete the zip.</code></pre>
+
+  <h2>Before you use it</h2>
+  <ul>
+    <li>You need <a href="https://nodejs.org">Node.js</a> and Claude Code. The skill sets up Remotion for you.</li>
+    <li>Remotion is free for individuals and for companies of up to 3 people. Bigger companies need a <a href="https://www.remotion.dev/license">paid license</a>.</li>
+    <li>I made it with Claude Haiku. It works with any Claude model, and a stronger one usually gives better designs.</li>
+    <li>Claude checks still pictures, not the motion. Watch your video before you post it.</li>
+  </ul>
+  <p><a href="motion-graphics/SKILL.md">Read the skill file</a> before you install it. It's plain text.</p>
+
+  <footer>Step-by-step videos: <a href="https://www.youtube.com/@derekhalvern">youtube.com/@derekhalvern</a> · <a href="/privacy.html">Privacy policy</a> · <a href="/terms.html">Terms of service</a></footer>
+</main>
+</body>
+</html>
